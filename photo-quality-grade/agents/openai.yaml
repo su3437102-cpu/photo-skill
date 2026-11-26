@@ -1,0 +1,4 @@
+interface:
+  display_name: "摄影照片直方图修复"
+  short_description: "按摄影意图分析整体及局部直方图，安全修复并复测"
+  default_prompt: "使用 $photo-quality-grade 分析这张照片的亮度、RGB 和主体背景关系，保留摄影风格，只有确认需要修复时才输出成品和前后对照。"

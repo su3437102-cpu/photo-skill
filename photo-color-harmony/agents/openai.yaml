@@ -1,0 +1,4 @@
+interface:
+  display_name: "摄影色彩和谐与配色分析"
+  short_description: "提取色板、色差、色相几何与区域配色，比较参考图"
+  default_prompt: "使用 $photo-color-harmony 分析这张摄影照片的配色、主体背景色彩关系和潜在干扰色，输出实测数据、配色报告及保留原意的优化建议。"

@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "rgb_quantization_bits": 5,
+  "palette_default_size": 6,
+  "palette_size_range": [2, 12],
+  "palette_merge_delta_e00": 3.0,
+  "palette_max_iterations": 35,
+  "min_region_pixels": 64,
+  "chromatic_min_c": 10.0,
+  "chromatic_lightness_range": [5.0, 95.0],
+  "min_chromatic_fraction_for_fit": 0.05,
+  "hue_bins": 36,
+  "geometry_rotation_step_deg": 1,
+  "minimum_arm_weight": 0.06,
+  "minimum_scheme_coverage": 0.80,
+  "accent_area_range": [0.005, 0.12],
+  "accent_min_c": 25.0,
+  "accent_min_delta_e00": 15.0,
+  "grid_size": 3,
+  "geometry_templates": {
+    "single_hue": {"offsets": [0], "half_width": 15},
+    "analogous_arc": {"offsets": [0], "half_width": 45},
+    "opposed": {"offsets": [0, 180], "half_width": 22.5},
+    "split_opposed": {"offsets": [0, 150, 210], "half_width": 20},
+    "triad": {"offsets": [0, 120, 240], "half_width": 20},
+    "rectangle": {"offsets": [0, 60, 180, 240], "half_width": 15},
+    "square": {"offsets": [0, 90, 180, 270], "half_width": 15}
+  }
+}
